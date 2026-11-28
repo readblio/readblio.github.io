@@ -55,8 +55,8 @@ Does not run on (these can't install Android apps, or run Android 8 or older): K
 
 ## Links
 
-- [Homepage (English)](https://readblio.github.io/en/)
-- [홈페이지(한국어)](https://readblio.github.io/)
+- [Homepage (English)](https://readblio.com/en/)
+- [홈페이지(한국어)](https://readblio.com/)
 - [Download (GitHub Releases)](https://github.com/hissinger/readblio/releases/latest)
 - [Source code and README](https://github.com/hissinger/readblio)
 - [Troubleshooting (Korean)](https://github.com/hissinger/readblio/blob/main/docs/TROUBLESHOOTING.md)

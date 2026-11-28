@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://readblio.github.io/sitemap.xml
+Sitemap: https://readblio.com/sitemap.xml
