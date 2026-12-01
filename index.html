@@ -248,16 +248,21 @@
     list-style: none; margin: 0 auto; padding: 0; max-width: 836px;
     display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 8px;
   }
-  .apps li { flex: 0 0 84px; font-size: 13px; line-height: 1.35; color: var(--ink); }
+  /* 이름이 한 줄이어도 두 줄 높이: 줄 간격이 같게 */
+  .apps li {
+    --icon: 60px; --icon-gap: 9px;
+    flex: 0 0 84px; font-size: 13px; line-height: 1.35; color: var(--ink);
+    min-height: calc(var(--icon) + var(--icon-gap) + 2lh);
+  }
   .apps .more { font-size: 14px; color: var(--sub); margin: 26px 0 0; }
   .apps img {
-    display: block; width: 60px; height: 60px; margin: 0 auto 9px;
+    display: block; width: var(--icon); height: var(--icon); margin: 0 auto var(--icon-gap);
     border-radius: 14px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .07);
   }
   @media (max-width: 560px) {
     .apps ul { gap: 16px 4px; max-width: 340px; }
-    .apps li { flex-basis: 78px; font-size: 12px; }
-    .apps img { width: 52px; height: 52px; border-radius: 12px; margin-bottom: 7px; }
+    .apps li { flex-basis: 78px; font-size: 12px; --icon: 52px; --icon-gap: 7px; }
+    .apps img { border-radius: 12px; }
   }
 
   /* 전자잉크 */
