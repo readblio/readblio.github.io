@@ -289,6 +289,17 @@
   }
   .half .device { position: absolute; left: 0; bottom: 40px; height: var(--hb); }
 
+  /* 사용 후기 */
+  .quote { max-width: 760px; margin: 56px auto 0; }
+  .quote blockquote { margin: 0; font-size: clamp(22px, 3vw, 30px); font-weight: 600; line-height: 1.45; letter-spacing: -0.01em; text-wrap: balance; }
+  .quote figcaption { margin-top: 14px; font-size: 15px; color: var(--sub); }
+  .quotes {
+    max-width: 860px; margin: 64px auto 0;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px; text-align: left;
+  }
+  .quotes figure { border-top: 1px solid var(--line); padding-top: 14px; }
+  .quotes blockquote { margin: 0; font-size: 17px; text-wrap: pretty; }
+  .quotes figcaption { margin-top: 8px; font-size: 14px; color: var(--sub); }
   /* 자주 묻는 질문 */
   .faq { max-width: 720px; margin: 56px auto 0; text-align: left; }
   .faq div { border-top: 1px solid var(--line); padding: 20px 0; }
@@ -433,6 +444,19 @@
       <li><b>스크롤 대신 쪽</b><span>목록은 한 쪽씩 넘깁니다. 밀거나 <span class="nw">‹ 1 / 2 › 를</span> 누릅니다.</span></li>
       <li><b>바뀐 곳만 다시</b><span>시계가 바뀌면 시계만. 부팅 직후에도 <span class="nw">바로 뜹니다.</span></span></li>
     </ul>
+  </section>
+  <section id="reviews">
+    <p class="kicker">사용 후기</p>
+    <h2>먼저 써 본 분들이<br>남긴 말.</h2>
+    <figure class="quote reveal"><blockquote>“킨들에 쌓이는 독서기록이 범용기 쓰면서 너무너무 아쉬웠는데 그 아쉬움을 한큐에 해결해준 앱”</blockquote><figcaption>oee*** · 오닉스 리프3</figcaption></figure>
+    <div class="quotes reveal">
+      <figure><blockquote>“여러 리더기를 쓰는데, 이 기기에서 뭘 읽었더라.. 고민할 필요없이 화면에 바로 뜨니까 너무 편리하고 좋네요.”</blockquote><figcaption>시나*** · 미북 E6</figcaption></figure>
+      <figure><blockquote>“바형 리더기에도 정말 잘 어울리는 런처에요”</blockquote><figcaption>석** · 비우즈 AiPaper Reader</figcaption></figure>
+      <figure><blockquote>“덕분에 독서량이 늘었습니다. 디자인도 예쁘고 실용적이고 기록 쌓이는 맛도 있어요.”</blockquote><figcaption>달리***</figcaption></figure>
+      <figure><blockquote>“런처안에 독서 기록에 자주쓰는 앱등등 사용 가능하니 기본 한본 런처로 들어갈일이 잘없네요”</blockquote><figcaption>블** · 한본 클리어6 터보</figcaption></figure>
+      <figure><blockquote>“네오3울트라의 가장 마음에 안드는 점이 런쳐였는데 덕분에 너무너무 잘 쓸것 같습니다.”</blockquote><figcaption>익** · 아이리더 네오3 울트라</figcaption></figure>
+      <figure><blockquote>“한 화면 안에 도서관 반납 며칠 남았는지도 뜨고 너무 좋아요”</blockquote><figcaption>외*</figcaption></figure>
+    </div>
   </section>
   <section id="faq">
     <h2>자주 묻는 질문</h2>

@@ -288,6 +288,17 @@
   }
   .half .device { position: absolute; left: 0; bottom: 40px; height: var(--hb); }
 
+  /* 사용 후기 */
+  .quote { max-width: 760px; margin: 56px auto 0; }
+  .quote blockquote { margin: 0; font-size: clamp(22px, 3vw, 30px); font-weight: 600; line-height: 1.45; letter-spacing: -0.01em; text-wrap: balance; }
+  .quote figcaption { margin-top: 14px; font-size: 15px; color: var(--sub); }
+  .quotes {
+    max-width: 860px; margin: 64px auto 0;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px; text-align: left;
+  }
+  .quotes figure { border-top: 1px solid var(--line); padding-top: 14px; }
+  .quotes blockquote { margin: 0; font-size: 17px; text-wrap: pretty; }
+  .quotes figcaption { margin-top: 8px; font-size: 14px; color: var(--sub); }
   /* 자주 묻는 질문 */
   .faq { max-width: 720px; margin: 56px auto 0; text-align: left; }
   .faq div { border-top: 1px solid var(--line); padding: 20px 0; }
@@ -432,6 +443,19 @@
       <li><b>Pages, not scrolling</b><span>Lists turn one page at a time. Swipe, or tap <span class="nw">‹ 1 / 2 ›.</span></span></li>
       <li><b>Only what changed</b><span>When the clock ticks, only the clock is redrawn. It’s ready right after boot.</span></li>
     </ul>
+  </section>
+  <section id="reviews">
+    <p class="kicker">Reviews</p>
+    <h2>What readers<br>are saying.</h2>
+    <figure class="quote reveal"><blockquote>“I love this launcher for my boox. It really helps take away from the distractions an android tablet can cause…”</blockquote><figcaption>not*** · BOOX</figcaption></figure>
+    <div class="quotes reveal">
+      <figure><blockquote>“I've really been enjoying this; thank you!”</blockquote><figcaption>Mus***</figcaption></figure>
+      <figure><blockquote>“I love how it actually reflects the actual reading progress in Kindle!”</blockquote><figcaption>ang*** · iReader Air 3 Pro</figcaption></figure>
+      <figure><blockquote>“This is exactly what I've been wanting for my viwoods reader c.”</blockquote><figcaption>Fal*** · Viwoods Reader C</figcaption></figure>
+      <figure><blockquote>“I installed it on my Inkbook Focus with koreader. I like it a lot, thank you!”</blockquote><figcaption>War*** · Inkbook Focus</figcaption></figure>
+      <figure><blockquote>“Works perfect on my boox go 7”</blockquote><figcaption>Org*** · BOOX Go 7</figcaption></figure>
+      <figure><blockquote>“Just what I was looking for. … works on c69.”</blockquote><figcaption>Eme*** · BOOX C69</figcaption></figure>
+    </div>
   </section>
   <section id="faq">
     <h2>Questions</h2>
