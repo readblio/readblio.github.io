@@ -211,6 +211,7 @@
     background: var(--ink); color: var(--bg); text-decoration: none; font-weight: 600; font-size: 16px;
   }
   .btn:hover, nav .gh:hover { opacity: .7; }
+  .btn.wait { opacity: .6; cursor: progress; }
 
   /* 기기 두 대: 실제 기기 사진(바탕을 뺀 흑백) 위에 앱 화면을 곱하기로 얹는다 */
   .pair {
@@ -481,6 +482,27 @@
 </footer>
 
 <script>
+  // APK 받기: 누르면 GitHub 에 최신 판을 물어 그 APK 를 바로 받는다. 묻지 못하면 링크대로 릴리스 쪽으로
+  document.querySelectorAll('a.btn[href$="/releases/latest"]').forEach((a) => a.addEventListener('click', async (ev) => {
+    if (ev.button || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    ev.preventDefault();
+    if (a.classList.contains('wait')) return;
+    a.classList.add('wait');
+    let url = a.href;
+    try {
+      const ctl = new AbortController();
+      setTimeout(() => ctl.abort(), 5000);
+      const r = await fetch('https://api.github.com/repos/hissinger/readblio/releases/latest', { signal: ctl.signal });
+      if (r.ok) {
+        const rel = await r.json();
+        const apk = rel.assets.find((x) => x.name === `Readblio-${rel.tag_name.replace(/^v/, '')}-release.apk`);
+        if (apk) url = apk.browser_download_url;
+      }
+    } catch (e) {}
+    a.classList.remove('wait');
+    location.href = url;
+  }));
+
   // 기기 그림은 화면에 들어올 때 한 번만 떠오른다
   const io = 'IntersectionObserver' in window && new IntersectionObserver((es) => {
     for (const e of es) if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); }
