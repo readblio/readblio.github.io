@@ -303,6 +303,20 @@
   }
   .half .device { position: absolute; left: 0; bottom: 40px; height: var(--hb); }
 
+  /* 꾸민 홈 넷: 넓으면 한 줄, 좁으면 둘씩. 기기 높이를 맞춘다. 100vw 에는 스크롤 막대(약 17px)가 들어 있어 그만큼 더 뺀다 */
+  .homes {
+    --h: min(430px, calc((100vw - 136px) / 2.47)); --gap: 28px;
+    margin: 64px auto 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 44px var(--gap);
+  }
+  .homes figure { margin: 0; width: calc(var(--h) * .7062); }
+  .homes .bar { width: calc(var(--h) * .5274); }
+  .homes figcaption { margin: 22px -10px 0; font-size: 14px; line-height: 1.5; color: var(--sub); text-wrap: balance; word-break: keep-all; }
+  .homes b { display: block; font-size: 16px; color: var(--ink); }
+  @media (max-width: 800px) {
+    .homes { --h: min(430px, calc((100vw - 76px) / 1.24)); --gap: 20px; max-width: calc(var(--h) * 1.24 + 24px); }
+    .homes figcaption { margin-inline: -4px; }
+  }
+
   /* 사용 후기 */
   .quote { max-width: 760px; margin: 56px auto 0; }
   .quote blockquote { margin: 0; font-size: clamp(22px, 3vw, 30px); font-weight: 600; line-height: 1.45; letter-spacing: -0.01em; text-wrap: balance; }
@@ -340,6 +354,7 @@
     <a class="opt" href="#auto">Auto-add</a>
     <a class="opt" href="#record">Reading log</a>
     <a class="opt" href="#year">Books this year</a>
+    <a class="opt" href="#widgets">Widgets</a>
     <details class="lang">
       <summary aria-label="English · Language">English</summary>
       <div>
@@ -462,6 +477,17 @@
       <figure>
         <div class="device palma"><img class="frame" src="../img/frame-palma.webp" alt="" width="434" height="823" loading="lazy"><img class="shot" src="../img/en-bar-year.webp" alt="Books this year on the Palma" width="560" height="1120" loading="lazy"></div>
       </figure>
+    </div>
+  </section>
+
+  <section id="widgets">
+    <h2>Make your home<br>your own.</h2>
+    <p class="lead">A bookcase, a reading calendar, a favorite line, a photo. Pick your widgets, then put each one where you like, at the size you like.</p>
+    <div class="homes reveal">
+      <figure class="bar"><div class="device palma"><img class="frame" src="../img/frame-palma.webp" alt="" width="434" height="823" loading="lazy"><img class="shot" src="../img/en-home-library.webp" alt="Clock and date, a bookcase of this year’s books, four books in progress, a December calendar" width="560" height="1120" loading="lazy"></div><figcaption><b>A bookcase at home</b>Books finished and in progress</figcaption></figure>
+      <figure><div class="device pebble"><img class="frame" src="../img/frame-pebble.webp" alt="" width="637" height="902" loading="lazy"><img class="shot" src="../img/en-home-record.webp" alt="The current book, a 15-day streak, 12 books finished this year, longest streak 21 days, a reading calendar, the last 7 days and today’s date" width="760" height="1032" loading="lazy"></div><figcaption><b>Reading every day</b>Your book and your numbers</figcaption></figure>
+      <figure class="bar"><div class="device palma"><img class="frame" src="../img/frame-palma.webp" alt="" width="434" height="823" loading="lazy"><img class="shot" src="../img/en-home-photo.webp" alt="Clock and a quote over a photo of a lamp and a pile of books, with the current book below" width="560" height="1120" loading="lazy"></div><figcaption><b>A line to live with</b>A photo, a quote, your book</figcaption></figure>
+      <figure><div class="device pebble"><img class="frame" src="../img/frame-pebble.webp" alt="" width="637" height="902" loading="lazy"><img class="shot" src="../img/en-home-now.webp" alt="A quote in a leaf frame, The Old Man and the Sea in progress, eight favorite apps" width="760" height="1032" loading="lazy"></div><figcaption><b>One book at a time</b>Your book and your favorite apps</figcaption></figure>
     </div>
   </section>
 

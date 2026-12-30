@@ -303,6 +303,20 @@
   }
   .half .device { position: absolute; left: 0; bottom: 40px; height: var(--hb); }
 
+  /* 꾸민 홈 넷: 넓으면 한 줄, 좁으면 둘씩. 기기 높이를 맞춘다. 100vw 에는 스크롤 막대(약 17px)가 들어 있어 그만큼 더 뺀다 */
+  .homes {
+    --h: min(430px, calc((100vw - 136px) / 2.47)); --gap: 28px;
+    margin: 64px auto 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 44px var(--gap);
+  }
+  .homes figure { margin: 0; width: calc(var(--h) * .7062); }
+  .homes .bar { width: calc(var(--h) * .5274); }
+  .homes figcaption { margin: 22px -10px 0; font-size: 14px; line-height: 1.5; color: var(--sub); text-wrap: balance; word-break: keep-all; }
+  .homes b { display: block; font-size: 16px; color: var(--ink); }
+  @media (max-width: 800px) {
+    .homes { --h: min(430px, calc((100vw - 76px) / 1.24)); --gap: 20px; max-width: calc(var(--h) * 1.24 + 24px); }
+    .homes figcaption { margin-inline: -4px; }
+  }
+
   /* 사용 후기 */
   .quote { max-width: 760px; margin: 56px auto 0; }
   .quote blockquote { margin: 0; font-size: clamp(22px, 3vw, 30px); font-weight: 600; line-height: 1.45; letter-spacing: -0.01em; text-wrap: balance; }
@@ -340,6 +354,7 @@
     <a class="opt" href="#auto">自動新增</a>
     <a class="opt" href="#record">閱讀記錄</a>
     <a class="opt" href="#year">今年讀的書</a>
+    <a class="opt" href="#widgets">小工具</a>
     <details class="lang">
       <summary aria-label="繁體中文 · Language">繁體中文</summary>
       <div>
@@ -462,6 +477,17 @@
       <figure>
         <div class="device palma"><img class="frame" src="../img/frame-palma.webp" alt="" width="434" height="823" loading="lazy"><img class="shot" src="../img/zh-tw-bar-year.webp" alt="Palma 上的今年讀的書" width="560" height="1120" loading="lazy"></div>
       </figure>
+    </div>
+  </section>
+
+  <section id="widgets">
+    <h2>主畫面，<br>由你布置。</h2>
+    <p class="lead"><span class="nw">書架、閱讀日曆、</span><span class="nw">喜歡的句子和照片。</span><span class="nw">挑選小工具，</span><span class="nw">放在想放的位置，</span><span class="nw">大小也由你決定。</span></p>
+    <div class="homes reveal">
+      <figure class="bar"><div class="device palma"><img class="frame" src="../img/frame-palma.webp" alt="" width="434" height="823" loading="lazy"><img class="shot" src="../img/zh-tw-home-library.webp" alt="時鐘和日期、擺著今年讀過的書的書架、四本在讀的書、12月的月曆" width="560" height="1120" loading="lazy"></div><figcaption><b>把書架搬到主畫面</b>讀過的書和在讀的書</figcaption></figure>
+      <figure><div class="device pebble"><img class="frame" src="../img/frame-pebble.webp" alt="" width="637" height="902" loading="lazy"><img class="shot" src="../img/zh-tw-home-record.webp" alt="正在讀的書、連續閱讀16天、今年讀完12本、本月每日平均36分鐘、閱讀日曆、最近7天和今天的日期" width="760" height="1032" loading="lazy"></div><figcaption><b>每天都讀一點</b>正在讀的書和閱讀數據</figcaption></figure>
+      <figure class="bar"><div class="device palma"><img class="frame" src="../img/frame-palma.webp" alt="" width="434" height="823" loading="lazy"><img class="shot" src="../img/zh-tw-home-photo.webp" alt="檯燈和一疊書的照片上放著時鐘和句子，下方是正在讀的書" width="560" height="1120" loading="lazy"></div><figcaption><b>留一句喜歡的話</b>照片、句子和正在讀的書</figcaption></figure>
+      <figure><div class="device pebble"><img class="frame" src="../img/frame-pebble.webp" alt="" width="637" height="902" loading="lazy"><img class="shot" src="../img/zh-tw-home-now.webp" alt="葉子相框裡的句子、正在讀的《德米安》、八個常用應用程式" width="760" height="1032" loading="lazy"></div><figcaption><b>專心讀一本書</b>一本書和常用應用程式</figcaption></figure>
     </div>
   </section>
 
