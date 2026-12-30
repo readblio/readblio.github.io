@@ -53,10 +53,34 @@ Does not run on (these can't install Android apps, or run Android 8 or older): K
 - **기록은 어디에 저장되나요?** 기기 안에만 저장되고 다른 곳으로 보내지 않습니다. 인터넷은 표지 검색(한국어 제목은 YES24, 그 밖은 Apple Books·Open Library), 책장 · 책 탑 위젯의 책등 받기(위젯을 넣었을 때 위젯에 보이는 책의 제목과 저자를 YES24와 Open Library에 보냅니다. 책등을 제목으로 고르면 받지 않습니다), 새 버전 확인과 만화 표지 풀기 도구 받기(둘 다 GitHub)에만 씁니다. 앱을 지우면 기록도 함께 지워집니다.
 - **Pebble Desk 와 같은 앱인가요?** 네. 1.8.1 까지의 이름이 Pebble Desk 이고, 1.9.0 부터 Readblio 입니다. 업데이트해도 기록과 설정은 그대로 남습니다.
 
+## 简体中文
+
+适用于文石 BOOX、掌阅 iReader、Meebook、Bigme 等安卓电子墨水屏阅读器的免费启动器。在微信读书、Kindle、KOReader 等应用中打开的书会自动出现在主屏幕，每本书的阅读时间也会保留下来。
+
+- **可以在哪些设备上使用？** 可以在 Android 9 及以上版本的电子墨水屏阅读器上使用。
+- **是免费的吗？** 免费，也没有广告。可用于非商业用途（PolyForm Strict 1.0.0）。不得再次分发修改版或 APK 副本。
+- **如何安装？** 从 GitHub Releases 下载 APK，复制到设备后，在文件管理器中点击安装。首次安装需要允许“安装未知应用”。然后在 Readblio 的设置 › 应用管理 › 默认主屏幕应用中，将 Readblio 设为主屏幕应用。之后的新版本可在设置 › 关于 › 更新中安装。
+- **为什么需要无障碍权限？** 用于识别您在电子书应用中打开的书。只接收受支持的电子书应用的界面，不会查看其他应用。阅读时间则通过 Android 的“使用情况访问权限”统计。
+- **阅读记录保存在哪里？** 只保存在设备上，不会发送到任何地方。联网仅用于以下情况：搜索封面（Apple Books 和 Open Library，韩文书名使用 YES24）；为书柜和书堆小部件获取书脊图片（添加小部件后，会将其中所显示书籍的书名和作者发送给 YES24 和 Open Library；书脊设为“书名”时不会获取）；检查新版本和下载漫画封面解压工具（均来自 GitHub）。卸载应用后，记录也会一并删除。
+- **和 Pebble Desk 是同一个应用吗？** 是的。1.8.1 及之前的版本名为 Pebble Desk，从 1.9.0 起改名为 Readblio。更新后，记录和设置都会保留。
+
+## 繁體中文
+
+適用於 BOOX、iReader、Meebook、Bigme 等 Android 電子紙閱讀器的免費啟動器。在 Kindle、Libby、KOReader 等應用程式中打開的書會自動出現在主畫面，每本書的閱讀時間也會保留下來。
+
+- **可以在哪些裝置上使用？** 可以在 Android 9 以上版本的電子紙閱讀器上使用。
+- **是免費的嗎？** 免費，也沒有廣告。可用於非商業用途（PolyForm Strict 1.0.0）。不得再次散布修改版或 APK 副本。
+- **如何安裝？** 從 GitHub Releases 下載 APK，複製到裝置後，在檔案管理員中點選安裝。首次安裝需要允許「安裝不明應用程式」。接著在 Readblio 的設定 › 應用程式管理 › 預設主畫面應用程式中，將 Readblio 設為主畫面應用程式。之後的新版本可在設定 › 關於 › 更新中安裝。
+- **為什麼需要無障礙權限？** 用於辨識您在電子書應用程式中打開的書。只接收支援的電子書應用程式的畫面，不會查看其他應用程式。閱讀時間則透過 Android 的「使用記錄存取權」統計。
+- **閱讀記錄儲存在哪裡？** 只儲存在裝置上，不會傳送到任何地方。連網僅用於以下情況：搜尋封面（Apple Books 和 Open Library，韓文書名使用 YES24）；為書櫃和書堆小工具取得書脊圖片（新增小工具後，會將其中所顯示書籍的書名和作者傳送給 YES24 和 Open Library；書脊設為「書名」時不會取得）；檢查新版本和下載漫畫封面解壓縮工具（皆來自 GitHub）。解除安裝應用程式後，記錄也會一併刪除。
+- **和 Pebble Desk 是同一個應用程式嗎？** 是的。1.8.1 及更早的版本名為 Pebble Desk，從 1.9.0 起改名為 Readblio。更新後，記錄和設定都會保留。
+
 ## Links
 
 - [Homepage (English)](https://readblio.com/en/)
 - [홈페이지(한국어)](https://readblio.com/)
+- [主页（简体中文）](https://readblio.com/zh-cn/)
+- [首頁（繁體中文）](https://readblio.com/zh-tw/)
 - [Download (GitHub Releases)](https://github.com/hissinger/readblio/releases/latest)
 - [Source code and README](https://github.com/hissinger/readblio)
 - [Troubleshooting (Korean)](https://github.com/hissinger/readblio/blob/main/docs/TROUBLESHOOTING.md)

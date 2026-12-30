@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Readblio — Android 电子墨水屏阅读器启动器</title>
+<meta name="description" content="适用于文石 BOOX、掌阅 iReader、Meebook、Bigme 等安卓电子墨水屏阅读器的免费启动器。在微信读书、Kindle、KOReader 等应用中打开的书会自动出现在主屏幕，每本书的阅读时间也会保留下来。">
+<meta name="keywords" content="电子墨水屏启动器, 墨水屏桌面, 电纸书桌面, 阅读器启动器, 安卓电子书阅读器, 阅读记录, 阅读时间统计, E Ink launcher, 文石 BOOX, 掌阅 iReader, 博阅 Meebook, Bigme, Crema Pebble, Kyobo sam 7 mono, Meebook E6, BOOX Palma, BOOX Leaf, BOOX Leaf2, BOOX Poke3, BOOX Poke6, iReader Ocean 5 Pro, iReader Tango, iReader Neo 3 Ultra, Viwoods AiPaper Mini, Moaan MIX7S, Minimal Phone, 微信读书, Kindle, KOReader, 静读天下, Readest">
+<link rel="canonical" href="https://readblio.com/zh-cn/">
+<link rel="alternate" hreflang="ko" href="https://readblio.com/">
+<link rel="alternate" hreflang="en" href="https://readblio.com/en/">
+<link rel="alternate" hreflang="zh-Hans" href="https://readblio.com/zh-cn/">
+<link rel="alternate" hreflang="zh-Hant" href="https://readblio.com/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://readblio.com/">
+<meta name="theme-color" content="#fbfbf9">
+<link rel="icon" href="../img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Readblio">
+<meta property="og:title" content="Readblio — Android 电子墨水屏阅读器启动器">
+<meta property="og:description" content="适用于文石 BOOX、掌阅 iReader、Meebook、Bigme 等安卓电子墨水屏阅读器的免费启动器。在微信读书、Kindle、KOReader 等应用中打开的书会自动出现在主屏幕，每本书的阅读时间也会保留下来。">
+<meta property="og:url" content="https://readblio.com/zh-cn/">
+<meta property="og:image" content="https://readblio.com/img/og-zh-cn.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Readblio — Android 电子墨水屏阅读器启动器">
+<meta name="twitter:description" content="适用于文石 BOOX、掌阅 iReader、Meebook、Bigme 等安卓电子墨水屏阅读器的免费启动器。在微信读书、Kindle、KOReader 等应用中打开的书会自动出现在主屏幕，每本书的阅读时间也会保留下来。">
+<meta name="twitter:image" content="https://readblio.com/img/og-zh-cn.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://readblio.com/#website",
+   "url": "https://readblio.com/",
+   "name": "Readblio",
+   "alternateName": "Pebble Desk",
+   "inLanguage": [
+    "ko",
+    "en",
+    "zh-Hans",
+    "zh-Hant"
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://readblio.com/zh-cn/#app",
+   "name": "Readblio",
+   "alternateName": "Pebble Desk",
+   "url": "https://readblio.com/zh-cn/",
+   "description": "适用于文石 BOOX、掌阅 iReader、Meebook、Bigme 等安卓电子墨水屏阅读器的免费启动器。在微信读书、Kindle、KOReader 等应用中打开的书会自动出现在主屏幕，每本书的阅读时间也会保留下来。",
+   "inLanguage": "zh-Hans",
+   "applicationCategory": "UtilitiesApplication",
+   "applicationSubCategory": "Launcher",
+   "softwareVersion": "1.9.14",
+   "datePublished": "2026-10-06",
+   "dateModified": "2026-12-30",
+   "releaseNotes": "https://github.com/hissinger/readblio/releases/tag/v1.9.14",
+   "operatingSystem": "Android 9.0 or later",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+   },
+   "isAccessibleForFree": true,
+   "downloadUrl": "https://github.com/hissinger/readblio/releases/latest",
+   "installUrl": "https://github.com/hissinger/readblio/releases/latest",
+   "codeRepository": "https://github.com/hissinger/readblio",
+   "license": "https://github.com/hissinger/readblio/blob/main/LICENSE",
+   "image": "https://readblio.com/img/og-zh-cn.png",
+   "screenshot": [
+    "https://readblio.com/img/zh-cn-pebble-home.webp",
+    "https://readblio.com/img/zh-cn-pebble-reading.webp",
+    "https://readblio.com/img/zh-cn-pebble-year.webp",
+    "https://readblio.com/img/zh-cn-bar-home.webp",
+    "https://readblio.com/img/zh-cn-bar-reading.webp",
+    "https://readblio.com/img/zh-cn-bar-year.webp"
+   ],
+   "featureList": [
+    "在电子书应用中打开的书自动添加到主屏幕（封面、书名、进度、到期日）",
+    "每本书的阅读时间、每日目标、连续阅读天数",
+    "今年读的书和读完记录（评分、感想、每次重读的记录）",
+    "用翻页代替滚动，没有动画",
+    "黑白和六种彩色主题、主屏幕背景图片、可调节的字号和行距"
+   ],
+   "keywords": "电子墨水屏启动器, 墨水屏桌面, 电纸书桌面, 阅读器启动器, 安卓电子书阅读器, 阅读记录, 阅读时间统计, E Ink launcher, 文石 BOOX, 掌阅 iReader, 博阅 Meebook, Bigme, Crema Pebble, Kyobo sam 7 mono, Meebook E6, BOOX Palma, BOOX Leaf, BOOX Leaf2, BOOX Poke3, BOOX Poke6, iReader Ocean 5 Pro, iReader Tango, iReader Neo 3 Ultra, Viwoods AiPaper Mini, Moaan MIX7S, Minimal Phone, 微信读书, Kindle, KOReader, 静读天下, Readest",
+   "author": {
+    "@type": "Person",
+    "name": "hissinger",
+    "url": "https://github.com/hissinger"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://readblio.com/zh-cn/#faq",
+   "inLanguage": "zh-Hans",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "可以在哪些设备上使用？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "可以在 Android 9 及以上版本的电子墨水屏阅读器上使用。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "是免费的吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "免费，也没有广告。可用于非商业用途（PolyForm Strict 1.0.0）。不得再次分发修改版或 APK 副本。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "如何安装？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "从 GitHub Releases 下载 APK，复制到设备后，在文件管理器中点击安装。首次安装需要允许“安装未知应用”。然后在 Readblio 的设置 › 应用管理 › 默认主屏幕应用中，将 Readblio 设为主屏幕应用。之后的新版本可在设置 › 关于 › 更新中安装。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "为什么需要无障碍权限？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "用于识别您在电子书应用中打开的书。只接收受支持的电子书应用的界面，不会查看其他应用。阅读时间则通过 Android 的“使用情况访问权限”统计。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "阅读记录保存在哪里？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "只保存在设备上，不会发送到任何地方。联网仅用于以下情况：搜索封面（Apple Books 和 Open Library，韩文书名使用 YES24）；为书柜和书堆小部件获取书脊图片（添加小部件后，会将其中所显示书籍的书名和作者发送给 YES24 和 Open Library；书脊设为“书名”时不会获取）；检查新版本和下载漫画封面解压工具（均来自 GitHub）。卸载应用后，记录也会一并删除。"
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "和 Pebble Desk 是同一个应用吗？",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "是的。1.8.1 及之前的版本名为 Pebble Desk，从 1.9.0 起改名为 Readblio。更新后，记录和设置都会保留。"
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- Cloudflare Web Analytics -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "5b1e7c707fc543a09681d700cc5949f8"}'></script>
+<style>
+  :root {
+    --bg: #fbfbf9;
+    --ink: #111;
+    --sub: #6b6b68;
+    --line: #dddcd7;
+    /* 기기 사진의 높이(두 대가 같은 높이: 페블 폭 0.706, 팔마 폭 0.527) */
+    --h: min(640px, calc((100vw - 32px) / 1.31));
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 48px; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif;
+    overflow-wrap: break-word;
+  }
+  a { color: inherit; }
+  .nw { white-space: nowrap; }
+
+  /* 위 줄: 지금 보는 구역이 진하게 */
+  nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(251, 251, 249, .86);
+    backdrop-filter: saturate(1.4) blur(14px);
+    -webkit-backdrop-filter: saturate(1.4) blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .in {
+    max-width: 980px; margin: 0 auto; padding: 0 16px;
+    height: 48px; display: flex; align-items: center; gap: 22px;
+    font-size: 14px;
+  }
+  nav .name { font-weight: 700; text-decoration: none; margin-right: auto; font-size: 16px; }
+  nav a { text-decoration: none; color: var(--sub); }
+  nav a:hover, nav a.now { color: var(--ink); }
+  nav a.now { font-weight: 600; }
+  nav .gh { display: flex; color: var(--ink); }
+  /* 언어 고르기 */
+  nav .lang { position: relative; color: var(--sub); }
+  nav .lang summary { list-style: none; cursor: pointer; white-space: nowrap; }
+  nav .lang summary::-webkit-details-marker { display: none; }
+  nav .lang summary::after { content: " ▾"; font-size: 12px; }
+  nav .lang summary:hover, nav .lang[open] summary, nav .lang [aria-current] { color: var(--ink); }
+  nav .lang div { position: absolute; right: -12px; top: calc(100% + 10px); padding: 6px 0; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; }
+  nav .lang div a { display: block; padding: 7px 20px; white-space: nowrap; }
+  nav .lang [aria-current] { font-weight: 600; }
+  @media (max-width: 560px) { nav .opt { display: none; } }
+
+  section { padding: 120px 16px 0; text-align: center; }
+  section:last-of-type { padding-bottom: 120px; }
+  .kicker { font-size: 15px; color: var(--sub); margin: 0 0 14px; }
+  h1, h2 { margin: 0; font-weight: 700; letter-spacing: -0.02em; line-height: 1.18; }
+  h1 { font-size: clamp(40px, 8vw, 76px); }
+  h2 { font-size: clamp(32px, 6vw, 56px); }
+  .lead {
+    max-width: 620px; margin: 22px auto 0;
+    font-size: clamp(17px, 2.2vw, 21px); color: var(--sub);
+    text-wrap: balance;
+  }
+  .actions { margin-top: 30px; display: flex; gap: 22px; justify-content: center; align-items: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 11px 24px; border-radius: 999px;
+    background: var(--ink); color: var(--bg); text-decoration: none; font-weight: 600; font-size: 16px;
+  }
+  .btn:hover, nav .gh:hover { opacity: .7; }
+  .btn.wait { opacity: .6; cursor: progress; }
+
+  /* 기기 두 대: 실제 기기 사진(바탕을 뺀 흑백) 위에 앱 화면을 곱하기로 얹는다 */
+  .pair {
+    display: flex; justify-content: center; align-items: flex-end;
+    gap: calc(var(--h) * .08);
+    margin: 56px auto 0;
+  }
+  figure { margin: 0; }
+  .device { position: relative; height: var(--h); filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .12)) drop-shadow(0 18px 28px rgba(0, 0, 0, .14)); }
+  .device img { display: block; }
+  .device .shot { mix-blend-mode: multiply; }
+  .device .frame { height: 100%; width: auto; }
+  .device .shot { position: absolute; }
+  .pebble { aspect-ratio: 637 / 902; }
+  .pebble .shot { left: 10.20%; top: 8.54%; width: 79.12%; height: 75.94%; }
+  .palma { aspect-ratio: 434 / 823; }
+  .palma .shot { left: 10.37%; top: 7.17%; width: 79.49%; height: 84.33%; border-radius: 4.6% / 2.3%; }
+
+  /* 자동 추가 */
+  .steps {
+    max-width: 860px; margin: 64px auto 0; padding: 0;
+    list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;
+    text-align: left; counter-reset: s;
+  }
+  .steps li { border-top: 1px solid var(--ink); padding-top: 14px; counter-increment: s; }
+  .steps li::before { content: counter(s); display: block; font-weight: 700; font-size: 15px; margin-bottom: 6px; }
+  .steps b { display: block; font-size: 19px; margin-bottom: 4px; }
+  .steps span { color: var(--sub); font-size: 16px; }
+  @media (max-width: 680px) { .steps { grid-template-columns: 1fr; gap: 24px; } }
+
+  /* 지원 앱: 줄을 바꿔 모두 보이게(넓으면 한 줄 9개, 좁으면 4개) */
+  .apps { margin: 80px 0 0; }
+  .apps h3 { font-size: 15px; font-weight: 600; color: var(--sub); margin: 0 0 22px; }
+  .apps ul {
+    list-style: none; margin: 0 auto; padding: 0; max-width: 836px;
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 8px;
+  }
+  /* 이름이 한 줄이어도 두 줄 높이: 줄 간격이 같게 */
+  .apps li {
+    --icon: 60px; --icon-gap: 9px;
+    flex: 0 0 84px; font-size: 13px; line-height: 1.35; color: var(--ink);
+    min-height: calc(var(--icon) + var(--icon-gap) + 2lh);
+  }
+  .apps .more { font-size: 14px; color: var(--sub); margin: 26px 0 0; }
+  .apps img {
+    display: block; width: var(--icon); height: var(--icon); margin: 0 auto var(--icon-gap);
+    border-radius: 14px; box-shadow: 0 0 0 1px rgba(0, 0, 0, .07);
+  }
+  @media (max-width: 560px) {
+    .apps ul { gap: 16px 4px; max-width: 340px; }
+    .apps li { flex-basis: 78px; font-size: 12px; --icon: 52px; --icon-gap: 7px; }
+    .apps img { border-radius: 12px; }
+  }
+
+  /* 전자잉크 */
+  .eink {
+    max-width: 860px; margin: 64px auto 0; padding: 0; list-style: none;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; text-align: left;
+  }
+  .eink li { border-top: 1px solid var(--line); padding-top: 14px; }
+  .eink b { display: block; font-size: 19px; margin-bottom: 4px; }
+  .eink span, .steps span { text-wrap: pretty; }
+  .eink span { color: var(--sub); font-size: 16px; }
+  @media (max-width: 680px) { .eink { grid-template-columns: 1fr; gap: 24px; } }
+
+  /* 별점·감상: 페블 한 대를 크게, 화면 아래쪽만(위 끝은 흐리게) */
+  .half {
+    --hb: min(720px, calc((100vw - 32px) / 0.706));
+    position: relative; margin: 56px auto 0;
+    width: calc(var(--hb) * 637 / 902); height: calc(var(--hb) * .66 + 40px);
+    clip-path: inset(0 -80px -80px -80px);  /* 위만 자른다(옆·아래 그림자는 남긴다) */
+  }
+  .half::after {  /* 잘린 위 끝을 바탕색으로 흐리게 */
+    content: ""; position: absolute; left: 0; right: 0; top: 0; height: 22%;
+    background: linear-gradient(var(--bg), rgba(251, 251, 249, 0)); z-index: 1;
+  }
+  .half .device { position: absolute; left: 0; bottom: 40px; height: var(--hb); }
+
+  /* 사용 후기 */
+  .quote { max-width: 760px; margin: 56px auto 0; }
+  .quote blockquote { margin: 0; font-size: clamp(22px, 3vw, 30px); font-weight: 600; line-height: 1.45; letter-spacing: -0.01em; text-wrap: balance; }
+  .quote figcaption { margin-top: 14px; font-size: 15px; color: var(--sub); }
+  .quotes {
+    max-width: 860px; margin: 64px auto 0;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px; text-align: left;
+  }
+  .quotes figure { border-top: 1px solid var(--line); padding-top: 14px; }
+  .quotes blockquote { margin: 0; font-size: 17px; text-wrap: pretty; }
+  .quotes figcaption { margin-top: 8px; font-size: 14px; color: var(--sub); }
+  /* 자주 묻는 질문 */
+  .faq { max-width: 720px; margin: 56px auto 0; text-align: left; }
+  .faq div { border-top: 1px solid var(--line); padding: 20px 0; }
+  .faq dt { font-weight: 600; font-size: 18px; margin: 0 0 6px; }
+  .faq dd { margin: 0; color: var(--sub); font-size: 16px; text-wrap: pretty; }
+
+  footer {
+    border-top: 1px solid var(--line); padding: 28px 16px 40px;
+    font-size: 13px; color: var(--sub); text-align: center; line-height: 1.8;
+  }
+  footer a { text-decoration: none; }
+
+  /* 스크롤하면 한 번 떠오른다 */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s ease, transform .8s ease; }
+  .reveal.on { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="in">
+    <a class="name" href="#top">Readblio</a>
+    <a class="opt" href="#auto">自动添加</a>
+    <a class="opt" href="#record">阅读记录</a>
+    <a class="opt" href="#year">今年读的书</a>
+    <details class="lang">
+      <summary aria-label="简体中文 · Language">简体中文</summary>
+      <div>
+        <a href="../" hreflang="ko" lang="ko">한국어</a>
+        <a href="../en/" hreflang="en" lang="en">English</a>
+        <a href="../zh-cn/" hreflang="zh-Hans" lang="zh-Hans" aria-current="page">简体中文</a>
+        <a href="../zh-tw/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+      </div>
+    </details>
+    <script>document.addEventListener("click", (e) => { const d = document.querySelector("nav .lang"); if (!d.contains(e.target)) d.open = false; });</script>
+    <a class="gh" href="https://github.com/hissinger/readblio" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a>
+  </div>
+</nav>
+
+<main id="top">
+  <section>
+    <p class="kicker">Android 电子墨水屏阅读器启动器</p>
+    <h1>正在读的书，<br>就在主屏幕。</h1>
+    <p class="lead">只放正在读的书、常用应用和今天的阅读时间。其余都是简洁的文字，一次一页。</p>
+    <div class="actions">
+      <a class="btn" href="https://github.com/hissinger/readblio/releases/latest">下载 APK</a>
+    </div>
+    <div class="pair">
+      <div class="device pebble"><img class="frame" src="../img/frame-pebble.webp" alt="" width="637" height="902"><img class="shot" src="../img/zh-cn-pebble-home.webp" alt="Crema Pebble 的主屏幕：正在读的《德米安》、另外三本在读的书、常用应用、今天阅读38分钟" width="760" height="1032"></div>
+      <div class="device palma"><img class="frame" src="../img/frame-palma.webp" alt="" width="434" height="823"><img class="shot" src="../img/zh-cn-bar-home.webp" alt="BOOX Palma 的主屏幕" width="560" height="1120"></div>
+    </div>
+  </section>
+
+  <section id="why">
+    <h2>书散落在各个应用里，<br>现在都汇集到主屏幕。</h2>
+    <p class="lead">在读什么、读到哪里、借的书何时到期，以前要逐个打开应用才知道，阅读统计也各记各的。Readblio 把各个电子书应用里的书放到同一个主屏幕，阅读时间和今年读的书也统一记录在一处。</p>
+  </section>
+
+  <section id="auto">
+    <h2>只要打开书就好。</h2>
+    <p class="lead">在电子书应用中打开一本书，Readblio 就会获取封面、书名、进度，借阅的书还包括到期日，并把它放到主屏幕最前面。无需手动添加。</p>
+    <ol class="steps reveal">
+      <li><b>在电子书应用中打开书</b><span>在书架上点开，或接着上次的位置继续读。</span></li>
+      <li><b>回到主屏幕，它就在最前面</b><span>封面取自书架，进度随阅读更新。</span></li>
+      <li><b>点一下，接着读</b><span>每本书都记得自己的应用，直接打开。</span></li>
+    </ol>
+    <div class="apps reveal">
+      <h3>支持自动添加的56款应用</h3>
+      <ul>
+        <li><img src="../img/apps/weread.png" alt="">微信读书</li>
+        <li><img src="../img/apps/kindle.png" alt="">Kindle</li>
+        <li><img src="../img/apps/kobo.png" alt="">Kobo Books</li>
+        <li><img src="../img/apps/libby.png" alt="">Libby</li>
+        <li><img src="../img/apps/hoopla.png" alt="">Hoopla</li>
+        <li><img src="../img/apps/koreader.png" alt="">KOReader</li>
+        <li><img src="../img/apps/readest.png" alt="">Readest</li>
+        <li><img src="../img/apps/readwise-books.png" alt="">Readwise Books</li>
+        <li><img src="../img/apps/bookfusion.png" alt="">BookFusion</li>
+        <li><img src="../img/apps/playbooks.png" alt="">Google Play 图书</li>
+        <li><img src="../img/apps/wattpad.png" alt="">Wattpad</li>
+        <li><img src="../img/apps/pocketbook.png" alt="">PocketBook</li>
+        <li><img src="../img/apps/mihon.png" alt="">Mihon</li>
+        <li><img src="../img/apps/kahon.png" alt="">Kahon</li>
+        <li><img src="../img/apps/komikku.png" alt="">Komikku</li>
+        <li><img src="../img/apps/futon.png" alt="">Futon</li>
+        <li><img src="../img/apps/kotatsu.png" alt="">Kotatsu</li>
+        <li><img src="../img/apps/kotatsu-redo.png" alt="">Kotatsu Redo</li>
+        <li><img src="../img/apps/perfect-viewer.png" alt="">Perfect Viewer</li>
+        <li><img src="../img/apps/comicdrive.png" alt="">ComicDrive</li>
+        <li><img src="../img/apps/librera.png" alt="">Librera</li>
+        <li><img src="../img/apps/librerax.png" alt="">LibreraX</li>
+        <li><img src="../img/apps/moonreader.png" alt="">静读天下</li>
+        <li><img src="../img/apps/ezviewer.png" alt="">EzViewer</li>
+        <li><img src="../img/apps/cherieviewer.png" alt="">CherieViewer</li>
+        <li><img src="../img/apps/woojoo.png" alt="">Woojoo</li>
+        <li><img src="../img/apps/kyobo-library.png" alt="">教保图书馆</li>
+        <li><img src="../img/apps/kyobo-ebook.png" alt="">教保 eBook</li>
+        <li><img src="../img/apps/millie.png" alt="">Millie</li>
+        <li><img src="../img/apps/aladin.png" alt="">Aladin</li>
+        <li><img src="../img/apps/bookers.png" alt="">Bookers</li>
+        <li><img src="../img/apps/ridi.png" alt="">RIDI</li>
+        <li><img src="../img/apps/ridipaper.png" alt="">RIDIPAPER 4</li>
+        <li><img src="../img/apps/yes24-library.png" alt="">YES24 图书馆</li>
+        <li><img src="../img/apps/myyes.png" alt="">my YES</li>
+        <li><img src="../img/apps/yes24-ebook.png" alt="">YES24 eBook</li>
+        <li><img src="../img/apps/eco.png" alt="">ECO Viewer 3.0</li>
+        <li><img src="../img/apps/bookcube.png" alt="">Bookcube</li>
+        <li><img src="../img/apps/naver-series.png" alt="">Naver Series</li>
+        <li><img src="../img/apps/kakao-page.png" alt="">KakaoPage</li>
+        <li><img src="../img/apps/naver-webtoon.png" alt="">WEBTOON</li>
+        <li><img src="../img/apps/welaaa.png" alt="">Welaaa</li>
+      </ul>
+      <p class="more">也支持文石 BOOX 和掌阅 iReader 设备的自带阅读器。</p>
+    </div>
+  </section>
+
+  <section id="record">
+    <h2>每本书的阅读时间，<br>都会留下。</h2>
+    <p class="lead">只统计停留在阅读界面的时间。达到每日目标，圆环就会闭合；每天读满5分钟，连续天数就会增加。读着读着睡着了？在日历中点开那一天就能修改时间，也可以补上读纸质书的时间。</p>
+    <div class="pair reveal">
+      <figure>
+        <div class="device pebble"><img class="frame" src="../img/frame-pebble.webp" alt="" width="637" height="902" loading="lazy"><img class="shot" src="../img/zh-cn-pebble-reading.webp" alt="阅读记录：连续阅读天数、今天38分钟、四周日历、本周读的书" width="760" height="1032" loading="lazy"></div>
+      </figure>
+      <figure>
+        <div class="device palma"><img class="frame" src="../img/frame-palma.webp" alt="" width="434" height="823" loading="lazy"><img class="shot" src="../img/zh-cn-bar-reading.webp" alt="Palma 上的阅读记录：日历和柱状图同时显示" width="560" height="1120" loading="lazy"></div>
+      </figure>
+    </div>
+  </section>
+
+  <section id="review">
+    <h2>读完一本书，<br>留下评分和感想。</h2>
+    <p class="lead">读完时可以打分，精确到半颗星，再写上几句感想。重读同一本书，每次的评分和感想都会单独保留。</p>
+    <div class="half reveal">
+      <div class="device pebble"><img class="frame" src="../img/frame-pebble.webp" alt="" width="637" height="902" loading="lazy"><img class="shot" src="../img/zh-cn-pebble-review.webp" alt="读完时的评分和感想菜单：四星半、两行感想、取消和读完按钮" width="760" height="1032" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section id="year">
+    <h2>读完的书，<br>汇成一年的书架。</h2>
+    <p class="lead">读完的书会在封面系上“读完”腰封，和评分一起汇集在这里。往年的书架也可以按年份查看。</p>
+    <div class="pair reveal">
+      <figure>
+        <div class="device pebble"><img class="frame" src="../img/frame-pebble.webp" alt="" width="637" height="902" loading="lazy"><img class="shot" src="../img/zh-cn-pebble-year.webp" alt="今年读的书：16本书的封面网格，读完的书带有腰封和评分" width="760" height="1032" loading="lazy"></div>
+      </figure>
+      <figure>
+        <div class="device palma"><img class="frame" src="../img/frame-palma.webp" alt="" width="434" height="823" loading="lazy"><img class="shot" src="../img/zh-cn-bar-year.webp" alt="Palma 上的今年读的书" width="560" height="1120" loading="lazy"></div>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>为电子墨水屏而做，<br>尽量少动。</h2>
+    <ul class="eink reveal">
+      <li><b>没有动画</b><span>没有滑动或淡入淡出的效果，屏幕闪烁更少。</span></li>
+      <li><b>翻页，而不是滚动</b><span>列表一次翻一页。滑动，或点击 <span class="nw">‹ 1 / 2 ›。</span></span></li>
+      <li><b>只刷新变化的部分</b><span>时间变了，就只重绘时钟。开机后立即可用。</span></li>
+    </ul>
+  </section>
+  <section id="reviews">
+    <p class="kicker">使用评价 · 译自英文</p>
+    <h2>读者们<br>这样说。</h2>
+    <figure class="quote reveal"><blockquote>“我很喜欢在 BOOX 上用这个启动器。它真的能减少安卓平板带来的干扰……”</blockquote><figcaption>not*** · BOOX</figcaption></figure>
+    <div class="quotes reveal">
+      <figure><blockquote>“用得非常开心，谢谢！”</blockquote><figcaption>Mus***</figcaption></figure>
+      <figure><blockquote>“它能反映 Kindle 里真实的阅读进度，太喜欢了！”</blockquote><figcaption>ang*** · iReader Air 3 Pro</figcaption></figure>
+      <figure><blockquote>“这正是我一直想给 Viwoods Reader C 找的东西。”</blockquote><figcaption>Fal*** · Viwoods Reader C</figcaption></figure>
+      <figure><blockquote>“我把它装在 Inkbook Focus 上，和 KOReader 一起用。非常喜欢，谢谢！”</blockquote><figcaption>War*** · Inkbook Focus</figcaption></figure>
+      <figure><blockquote>“在我的 BOOX Go 7 上运行得非常好”</blockquote><figcaption>Org*** · BOOX Go 7</figcaption></figure>
+      <figure><blockquote>“正是我要找的。……在 C69 上可以用。”</blockquote><figcaption>Eme*** · BOOX C69</figcaption></figure>
+    </div>
+  </section>
+  <section id="faq">
+    <h2>常见问题</h2>
+    <dl class="faq">
+      <div><dt>可以在哪些设备上使用？</dt><dd>可以在 Android 9 及以上版本的电子墨水屏阅读器上使用。</dd></div>
+      <div><dt>是免费的吗？</dt><dd>免费，也没有广告。可用于非商业用途（PolyForm Strict 1.0.0）。不得再次分发修改版或 APK 副本。</dd></div>
+      <div><dt>如何安装？</dt><dd>从 GitHub Releases 下载 APK，复制到设备后，在文件管理器中点击安装。首次安装需要允许“安装未知应用”。然后在 Readblio 的设置 › 应用管理 › 默认主屏幕应用中，将 Readblio 设为主屏幕应用。之后的新版本可在设置 › 关于 › 更新中安装。</dd></div>
+      <div><dt>为什么需要无障碍权限？</dt><dd>用于识别您在电子书应用中打开的书。只接收受支持的电子书应用的界面，不会查看其他应用。阅读时间则通过 Android 的“使用情况访问权限”统计。</dd></div>
+      <div><dt>阅读记录保存在哪里？</dt><dd>只保存在设备上，不会发送到任何地方。联网仅用于以下情况：搜索封面（Apple Books 和 Open Library，韩文书名使用 YES24）；为书柜和书堆小部件获取书脊图片（添加小部件后，会将其中所显示书籍的书名和作者发送给 YES24 和 Open Library；书脊设为“书名”时不会获取）；检查新版本和下载漫画封面解压工具（均来自 GitHub）。卸载应用后，记录也会一并删除。</dd></div>
+      <div><dt>和 Pebble Desk 是同一个应用吗？</dt><dd>是的。1.8.1 及之前的版本名为 Pebble Desk，从 1.9.0 起改名为 Readblio。更新后，记录和设置都会保留。</dd></div>
+    </dl>
+    <div class="actions" style="margin-top: 56px">
+      <a class="btn" href="https://github.com/hissinger/readblio/releases/latest">下载 APK</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  联系方式 <a href="mailto:loje75@gmail.com">loje75@gmail.com</a><br>
+  屏幕中的书籍和阅读记录均为示例。封面来自微信读书。<br>
+  © 2026 hissinger · <a href="https://github.com/hissinger/readblio/blob/main/LICENSE">PolyForm Strict 1.0.0</a>
+</footer>
+
+<script>
+  // Download APK: on click, ask GitHub for the latest release and download its APK directly. If that fails, follow the link to the releases page
+  document.querySelectorAll('a.btn[href$="/releases/latest"]').forEach((a) => a.addEventListener('click', async (ev) => {
+    if (ev.button || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    ev.preventDefault();
+    if (a.classList.contains('wait')) return;
+    a.classList.add('wait');
+    let url = a.href;
+    try {
+      const ctl = new AbortController();
+      setTimeout(() => ctl.abort(), 5000);
+      const r = await fetch('https://api.github.com/repos/hissinger/readblio/releases/latest', { signal: ctl.signal });
+      if (r.ok) {
+        const rel = await r.json();
+        const apk = rel.assets.find((x) => x.name === `Readblio-${rel.tag_name.replace(/^v/, '')}-release.apk`);
+        if (apk) url = apk.browser_download_url;
+      }
+    } catch (e) {}
+    a.classList.remove('wait');
+    location.href = url;
+  }));
+
+  // Devices fade in once as they come into view
+  const io = 'IntersectionObserver' in window && new IntersectionObserver((es) => {
+    for (const e of es) if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); }
+  }, { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('.reveal').forEach((el) => io ? io.observe(el) : el.classList.add('on'));
+
+  // Nav: highlight the section crossing the middle of the screen
+  const links = [...document.querySelectorAll('nav a.opt')];
+  const sections = links.map((a) => document.querySelector(a.getAttribute('href')));
+  function spy() {
+    const mid = innerHeight / 2;
+    let now = -1;
+    sections.forEach((s, i) => { const r = s.getBoundingClientRect(); if (r.top <= mid && r.bottom > mid) now = i; });
+    links.forEach((a, i) => a.classList.toggle('now', i === now));
+  }
+  addEventListener('scroll', spy, { passive: true });
+  addEventListener('resize', spy);
+  spy();
+</script>
+</body>
+</html>

@@ -5,6 +5,8 @@
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://readblio.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://readblio.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://readblio.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://readblio.com/zh-tw/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readblio.com/"/>
   </url>
   <url>
@@ -12,6 +14,26 @@
     <lastmod>2026-12-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://readblio.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://readblio.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://readblio.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://readblio.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readblio.com/"/>
+  </url>
+  <url>
+    <loc>https://readblio.com/zh-cn/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readblio.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readblio.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://readblio.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://readblio.com/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://readblio.com/"/>
+  </url>
+  <url>
+    <loc>https://readblio.com/zh-tw/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://readblio.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://readblio.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://readblio.com/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://readblio.com/zh-tw/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://readblio.com/"/>
   </url>
 </urlset>

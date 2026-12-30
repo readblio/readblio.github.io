@@ -7,8 +7,10 @@
 <meta name="description" content="A free, text-first launcher for Android E Ink readers like BOOX, Meebook, iReader, Crema and Bigme. Books you open in Kindle, Libby, KOReader and more appear on your home screen, and reading time is kept for every book.">
 <meta name="keywords" content="E Ink launcher, e-reader launcher, e-ink home screen, Android e-reader, reading tracker, reading log, Crema, Onyx BOOX, Meebook, iReader, Bigme, Crema Pebble, Kyobo sam 7 mono, Meebook E6, BOOX Palma, BOOX Leaf, BOOX Leaf2, BOOX Poke3, BOOX Poke6, iReader Ocean 5 Pro, iReader Tango, iReader Neo 3 Ultra, Viwoods AiPaper Mini, Moaan MIX7S, Minimal Phone, Kindle app, Libby, KOReader, Moon+ Reader, Google Play Books, Wattpad">
 <link rel="canonical" href="https://readblio.com/en/">
-<link rel="alternate" hreflang="en" href="https://readblio.com/en/">
 <link rel="alternate" hreflang="ko" href="https://readblio.com/">
+<link rel="alternate" hreflang="en" href="https://readblio.com/en/">
+<link rel="alternate" hreflang="zh-Hans" href="https://readblio.com/zh-cn/">
+<link rel="alternate" hreflang="zh-Hant" href="https://readblio.com/zh-tw/">
 <link rel="alternate" hreflang="x-default" href="https://readblio.com/">
 <meta name="theme-color" content="#fbfbf9">
 <link rel="icon" href="../img/icon-32.png" sizes="32x32" type="image/png">
@@ -24,6 +26,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Readblio — E Ink launcher for Android e-readers">
 <meta name="twitter:description" content="A free, text-first launcher for Android E Ink readers like BOOX, Meebook, iReader, Crema and Bigme. Books you open in Kindle, Libby, KOReader and more appear on your home screen, and reading time is kept for every book.">
@@ -40,7 +44,9 @@
    "alternateName": "Pebble Desk",
    "inLanguage": [
     "ko",
-    "en"
+    "en",
+    "zh-Hans",
+    "zh-Hant"
    ]
   },
   {
@@ -190,7 +196,15 @@
   nav a:hover, nav a.now { color: var(--ink); }
   nav a.now { font-weight: 600; }
   nav .gh { display: flex; color: var(--ink); }
-  nav .lang { color: var(--sub); }
+  /* 언어 고르기 */
+  nav .lang { position: relative; color: var(--sub); }
+  nav .lang summary { list-style: none; cursor: pointer; white-space: nowrap; }
+  nav .lang summary::-webkit-details-marker { display: none; }
+  nav .lang summary::after { content: " ▾"; font-size: 12px; }
+  nav .lang summary:hover, nav .lang[open] summary, nav .lang [aria-current] { color: var(--ink); }
+  nav .lang div { position: absolute; right: -12px; top: calc(100% + 10px); padding: 6px 0; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; }
+  nav .lang div a { display: block; padding: 7px 20px; white-space: nowrap; }
+  nav .lang [aria-current] { font-weight: 600; }
   @media (max-width: 560px) { nav .opt { display: none; } }
 
   section { padding: 120px 16px 0; text-align: center; }
@@ -326,7 +340,16 @@
     <a class="opt" href="#auto">Auto-add</a>
     <a class="opt" href="#record">Reading log</a>
     <a class="opt" href="#year">Books this year</a>
-    <a class="lang" href="../" hreflang="ko" lang="ko">한국어</a>
+    <details class="lang">
+      <summary aria-label="English · Language">English</summary>
+      <div>
+        <a href="../" hreflang="ko" lang="ko">한국어</a>
+        <a href="../en/" hreflang="en" lang="en" aria-current="page">English</a>
+        <a href="../zh-cn/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+        <a href="../zh-tw/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+      </div>
+    </details>
+    <script>document.addEventListener("click", (e) => { const d = document.querySelector("nav .lang"); if (!d.contains(e.target)) d.open = false; });</script>
     <a class="gh" href="https://github.com/hissinger/readblio" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg></a>
   </div>
 </nav>
